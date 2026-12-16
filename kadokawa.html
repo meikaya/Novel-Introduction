@@ -4,81 +4,79 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>小説紹介</title>
+  <!-- フォント変更Googleフォント -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap" rel="stylesheet">
+  <!-- jquery導入 -->
   <script src="https://ajax.googleapis.com/ajax/lids/3.3.1/jpuery.min.js"></script>
-  <link rel="stylesheet" href="css/style.css">
+  <!-- Font awesome導入 -->
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.4/css/all.css">
+  <!-- AOS導入 -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <!-- css導入 -->
+  <link rel="stylesheet" href="css/style.css">
  </head>
  <body>
-<div class="wrapper">
- <!-- ヘッダー -->
- <header class="header">
-  <div class="container">
-    <div class="title-block">
-      <h1 class="logo"><a href="index.html">小説紹介</a></h1>
+  
+  <header>
+    <div class="head">
+      <!-- ハンバーガーメニュ -->
+      <section class="hamburger" id="open_nav">
+        <div class="btn-trigger" id="btn01">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+      <div class="title">
+        <h1><a href="index.html">小説紹介</a></h1>
+      </div>
+      <div style="width: 60px;"></div>
     </div>
-    <div class="hamburger" id="open_nav">
-      <img src="images/hanba-ga-.png" alt="ハンバーガーメニュー">
-    </div>
-  </div>
     <nav class="nav">
-      
+        <!-- ハンバーガーメニューの開いた中身 -->
     </nav>
-</header>
- <!-- <header class="header">
-  <h1 class="logo"><a href="index.html">小説紹介</a></h1>
-  <nav class="nav">
-   <ul>
-     <li><a href="index.html">ホーム</a></li>
-     <li><a href="syuueisya.html">集英社みらい文庫</a></li>
-     <li><a href="kadokawa.html">角川つばさ文庫</a></li>
-     <li><a href="koudannsya.html">講談社青い鳥文庫</a></li>
-     <li><a href="hyouronnka.html">評論社</a></li>
-     <li><a href="rironnsya.html">理論社</a></li>
-     <li><a href="contact.html">アンケート</a></li>
-   </ul>
-  </nav>
-</header> -->
-<!-- ヘッダー　ここまで -->
-<!-- メイン -->
+  </header>
+
 <main>
   <h1>つばさ文庫</h1>
-  <div class="book-block">
     <biv class="book-item">
-      <biv class="book-photo">
-        <img class="photo" src="images/bokurano.jpg" alt="ぼくらの七日間戦争">
-      </biv>
+      <img class="photo" src="images/bokurano.jpg" alt="ぼくらの七日間戦争" width="250" heigth="333">
       <biv class="book-text">
         <h2>僕らの七日間戦争</h2>
-        <p>明日から夏休みという日に、東京下町の中学校1年2組の男子生徒全員が突如全員学校が終わっても帰ってこなくなりいなくなってしまった。事故や誘拐ではない、生徒は一か月前につぶれた会社を開放区とし立てこもり大人や先生たちに”反乱”を起こしたのだった。テレビが来たり大人や先生が来たり男子生徒は大喜び、その間に男子の一人の生徒が本当の誘拐事件に巻き込まれてしまい大人や先生たちはどうしていいのかわからず大混乱。その間に男子生徒は女子に連絡をし、女子生徒が経てたびっくりするような大作戦をなんと”大人”の手を借りて実行している！どんどん次が気になってしまって想像していたものよりも全く違う文が出てきたり、ずっとずっと読んでいたくなるような文ばかりでした。子供からの目線、大人からの目線が書かれているんだけど子供たちのほうを応援したくなります。ドキドキしたり面白おかしく読める夢中になれる本です。</p>
-        
+        <p>明日から夏休みという日に、東京下町の1年2組の男子中学生
+        が突如全員がいなくなってしまった。事故や誘拐ではない、生徒は立てこもり”反乱”を起こしたのだった。テレビが来たり大人や先生が来たり男子生徒は大喜び、その間に男子の一人の生徒が本当の誘拐事件に巻き込まれてしまい大混乱。その間に男子生徒は女子に連絡をし、びっくりするような大作戦を実行中！ドキドキ面白おかしく読める夢中になれる本です。</p>
+        <p>！！！出典を調べて書いておく！！！</p>
       </biv>
     </biv>
+
     <biv class="book-item">
-      <biv class="book-photo">
-        <img class="photo" src="images/kuusoukagakudokuhonn.jpg" alt="ジュニア空想科学読本">
-      </biv>
+      <img class="photo" src="images/kuusoukagakudokuhonn.jpg" alt="ジュニア空想科学読本" width="250" heigth="333">
       <biv class="book-text">
         <h2>ジュニア空想科学読本</h2>
-        <p>テレビや漫画でよくある空想上のことをまじめに科学的に考えたらどうなるのか、という疑問をまとめたのがこの本です。例えばドラえもんが頭に小さなプロペラをつけて飛んでいます。名探偵コナンでは高校二年生の工藤新一が謎の薬を飲まされ体だけ小学一年生になってしまった。こんなことはあり得ないと思いますがちょっと心のどこかで科学が進歩したら実現できるのかもしれないと思っている人は少なからずいると思います。そして実現されたらどんな問題が出てくるのか、いろいろなテーマを考えてもどれも予測できないとっても面白い結果が出てきます。この本は人が想像で作り出したことを実際に考えてみて理科は面白いということをわかってもらいたい、理科を好きになってほしい、という製作者さんの思いから空想科学読本をわかりやすく書き直してできた作品です。</p>
+        <p>テレビや漫画でよくある空想上のことをまじめに、科学的に考えたらどうなるのか、という疑問をまとめたのがこの本です。タケコプター。名探偵コナンの謎の薬。心のどこかで科学が進歩したら実現できるかも、と思っているもの。これは人が想像で作り出したことが、現実だとどうなるのかを考え面白おかしくまとめています。</p>
+        <p>！！！出典を調べて書いておく！！！</p>
       </biv>
     </biv>
+
     <biv class="book-item">
-      <biv class="book-photo">
-        <img class="photo" src="images/syouhinnkatarogu.jpg" alt="世にも奇妙な商品カタログ">
-      </biv>
+      <img class="photo" src="images/syouhinnkatarogu.jpg" alt="世にも奇妙な商品カタログ" width="250" heigth="333">
       <biv class="book-text">
         <h2 id="kimyou">世にも奇妙な商品カタログ</h2>
-        <p>ましろはちょっとした山の上にあるさびれた展望台にやってきていた。ましろが暇つぶしに望遠鏡を見ているとものすごく派手なショッキング・ピンクのの洋服を着た女の子が立っていた、そして消えた。ましろがびっくりしてそこに行くと真っ黒な本と小さな白い箱が置いてあった。開くとその本はカタログで「インスタント死神」「友達くじ」「処刑セット」「冬しか買えないアイスクリーム」「？？金魚（赤）」「記憶消去ボタン」もう名前だけで怪しいような商品がいっぱいだった。そこには、こんなことがしたい！こんなとこに行ってみたい！などを思っている人の前にポツンとあらわれて、それを使う前のこと、使う時のこと、使った後のことが書かれていた。はじめは願いをかなえてくれるすごい商品に思えるが、使った人すごい商品に思えるが使った人は必ず予想外の結末を迎えてしまう。そして、カタログなのにこの商品が欲しい！と思わないようになってある。この本はこんなのがあったらいいという希望と、こんなはずではなかったという失望が隣り合わせに書いてある本です。</p>
+        <p>この本はカタログです。このカタログに載っている商品は、こんなことがしたい！こんなとこに行ってみたい！などを思っている人の前にポツンとあらわれます。はじめは願いをかなえてくれるすごい商品に思えますが、使った人は必ず予想外の最悪の結末を迎えてしまいます。この本は商品使用者のこんなのがあったらいいという希望と、こんなはずではなかったという失望が隣り合わせに書いてあるカタログです。</p>
+        <p>！！！出典を調べて書いておく！！！</p>
       </biv>
     </biv>
-  </div>
 </main>
 <!-- メイン　ここまで -->
+
 <!-- フッター -->
 <footer class="footer">
  <p>&copy;Copyight KUJIRA Cafe. All rights reserved.</p>
 </footer>
 <!-- フッター　ここまで -->
+
 <!-- メニュー画面 -->
 <nav id="nav">
   <ul>
@@ -114,25 +112,30 @@
           appear = true;
           pagetop.stop().animate({
             'bottom': '20px' //下から20pxの位置に
-          },1000);//1秒かけて現れる
+          },500);//0.5秒かけて現れる
         }
       } else {
         if (appear) {
           appear = false;
             pagetop.stop().animate({
               'bottom':'-100px' //下から-100pxの位置に
-            },1000); //1秒かけて隠れる
+            },500); //0.5秒かけて隠れる
           }
         }
       });
       pagetop.click(function () {
-        $('body, html').animate({ scrollTop: 0 }, 1500);//1.5秒かけてトップへ戻る
+        $('body, html').animate({ scrollTop: 0 }, 500);//0.5秒かけてトップへ戻る
         return false;
       });
   });
 </script>
- </div>
+
+<!-- AOS導入 -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
  
-  </body>
- </html>
- <!-- ハンバーガーメニュークリック　終わり -->
+</body>
+</html>
+<!-- ハンバーガーメニュークリック　終わり -->
