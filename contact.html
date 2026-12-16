@@ -1,0 +1,129 @@
+<!doctype html>
+<html>
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小説紹介</title>
+  <script src="https://ajax.googleapis.com/ajax/lids/3.3.1/jpuery.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.4/css/all.css">
+ </head>
+ <body>
+<div class="wrapper">
+ <!-- ヘッダー -->
+ <header class="header">
+  <div class="container">
+    <div class="title-block">
+      <h1 class="logo"><a href="index.html">小説紹介</a></h1>
+    </div>
+    <div class="hamburger" id="open_nav">
+      <img src="images/hanba-ga-.png" alt="ハンバーガーメニュー">
+    </div>
+  </div>
+    <nav class="nav">
+      
+    </nav>
+</header>
+   <!-- <ul>
+    <li class="bo-da-"><a href="index.html">ホーム</a></li>
+    <li class="bo-da-" class="bo-da-"><a href="syuueisya.html">集英社みらい文庫</a></li>
+    <li class="bo-da-"><a href="kadokawa.html">角川つばさ文庫</a></li>
+    <li class="bo-da-"><a href="koudannsya.html">講談社青い鳥文庫</a></li>
+    <li class="bo-da-"><a href="hyouronnka.html">評論社</a></li>
+    <li class="bo-da-"><a href="rironnsya.html">理論社</a></li>
+    <li class="last"><a href="contact.html">アンケート</a></li>
+   </ul> -->
+<!-- ヘッダー　ここまで -->
+
+<!-- メイン -->
+<main>
+  <h1>アンケート</h1>
+  <form method="GET" action="result.html">
+    <div>
+      本は読んだことはありますか?<br>
+      <label><input type="radio" name="本を読んだor読んでない" value="はい" checked>はい</label>
+      <label><input type="radio" name="本を読んだor読んでない" value="いいえ">いいえ</label>
+    </div>
+    <div>
+      どのジャンルの本を読んだことがありますか<br>
+      <label><input type="checkbox" name="どのような本を読んだことがあるか" value="コミック">コミック</label>
+      <label><input type="checkbox" name="どのような本を読んだことがあるか" value="雑誌">雑誌</label>
+      <label><input type="checkbox" name="どのような本を読んだことがあるか" value="小説">小説</label>
+      <label><input type="checkbox" name="どのような本を読んだことがあるか" value="単行本">単行本</label>
+    </div>
+    <div>
+      <label>面白そうな小説はどれでしたか<br>
+      <input type="text" name="面白そうな小説" placeholder="本の名前 種類"></label>
+    </div>
+    <div>
+      どうしてそう思いましたか？<br>
+      <textarea name="なぜそう思ったか"></textarea>
+    </div>
+  <div>
+    <input type="submit" name="送信" value="送信">
+  </div>
+  </form>
+</main>
+<!-- メイン　ここまで -->
+<!-- フッター -->
+<footer class="footer">
+ <p>&copy;Copyight KUJIRA Cafe. All rights reserved.</p>
+</footer>
+<!-- フッター　ここまで -->
+<!-- メニュー画面 -->
+<nav id="nav">
+  <ul>
+    <li class="bo-da-"><a href="index.html">ホーム</a></li>
+    <li class="bo-da-" class="bo-da-"><a href="syuueisya.html">集英社みらい文庫</a></li>
+    <li class="bo-da-"><a href="kadokawa.html">角川つばさ文庫</a></li>
+    <li class="bo-da-"><a href="koudannsya.html">講談社青い鳥文庫</a></li>
+    <li class="bo-da-"><a href="hyouronnka.html">評論社</a></li>
+    <li class="bo-da-"><a href="rironnsya.html">理論社</a></li>
+    <li class="last"><a href="contact.html">アンケート</a></li>
+  </ul>
+</nav>
+<div id="page_top"><a href="#"></a></div>
+<!-- メニュー画面　ここまで -->
+ <!-- ハンバーガーメニュークリック -->
+ <script src="scripts/jquery-3.4.1.min.js"></script>
+ <script>
+ 'use strict';
+
+ $(document).ready(function(){
+   $('#open_nav').on('click',function(){
+     $('#nav').toggleClass('show');
+   });
+ });
+ </script>
+ <script>
+  jQuery(function() {
+    var appear = false;
+    var pagetop = $('#page_top');
+    $(window).scroll(function () {
+      if($(this).scrollTop() > 300) { //300pxスクロールしたら
+        if(appear == false) {
+          appear = true;
+          pagetop.stop().animate({
+            'bottom': '20px' //下から20pxの位置に
+          },1000);//1秒かけて現れる
+        }
+      } else {
+        if (appear) {
+          appear = false;
+            pagetop.stop().animate({
+              'bottom':'-100px' //下から-100pxの位置に
+            },1000); //1秒かけて隠れる
+          }
+        }
+      });
+      pagetop.click(function () {
+        $('body, html').animate({ scrollTop: 0 }, 1500);//1.5秒かけてトップへ戻る
+        return false;
+      });
+  });
+</script>
+ </div>
+ 
+  </body>
+ </html>
+ <!-- ハンバーガーメニュークリック　終わり -->
