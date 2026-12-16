@@ -1,121 +1,106 @@
 @charset "UTF-8";
 
-/*すべてのwebページに適用される*/
+/*すべてのwebページに適用*/
 html {
   font-family: sans-serif;
+  line-height: 1.6;
+  color: #000;
+
+  /* Googleフォント設定 */
+  font-family: "Kiwi Maru", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 html * {
   box-sizing: border-box;
 }
 body{
-  margin: 0 0 0 0 ;
-  background-color: #fdf3e0;
+  margin: 0;
 }
-.wrapper  {
-  margin: 0 auto 0 auto;
-  max-width: 960px;
+h1,h2,p,ul,a,li {
+  padding: 0; 
+  margin: 0;
 }
-h1{
-  color: #3f5170;
-}
-h2 {
-  color: #3f5170;
-  font-size: 22px;
-  border-bottom: 3px dotted #3f5170;
-  margin-top: 20px;
-  margin-right: 0px;
-  margin-bottom: 20px;
-  margin-left: 0px;
-  padding-top: 5px;
-  padding-right: 5px;
-  padding-bottom: 5px;
-  padding-left: 5px;
-}
-p {
-  line-height: 1.6;
-}
-a:link {
-  color: #4687ff;
+a,li {
   text-decoration: none;
-}
-a:visited {
-  color: #4687ff;
-  text-decoration: none;
-}
-a:hover {
-  color: #46cbff;
-  text-decoration: none;
-}
-a:active {
-  color: #4668ff;
-  text-decoration: none;
-}
-img {
-  max-width: 100%;
-  height: auto;
+  color: #000;
+  list-style: none;
 }
 
-/* すべてのページに適用 - ヘッダー - */
-.logo {
-  margin: 50px 0 40px 0;
-  line-height: 0;
-  text-align: center;
-  color: #5691ff;
+/* ヘッダー */
+header {
+  background-color: #e2f1ff;
+  border-bottom: 1px solid;
+}
+.head {
+  width: 70%;
+  max-width: 739px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+h1 {
   font-size: 48px;
 }
-.nav li {
-  display: inline;
-  list-style-type: none;
-  padding-right: 30px;
+
+/* main */
+main {
+  width: 70%;
+  max-width: 739px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 36px;
+    margin-bottom: 16px;
+  }
 }
-header .nav {
-  margin: 0 0 0 0;
-  padding: 20px 10px 15px 20px;
-  background-image: url(../images/menu-bg.png);
-  background-repeat: repeat-x;
-}
-.nav a:link {
-  color: #3c454d;
-  text-decoration: none;
-}
-.nav a:visited {
-  color: #3c454d;
-  text-decoration: none;
-}
-.nav a:hover {
-  color: #7b8dac;
-  text-decoration: none;
-}
-.nav a:active {
-  color: #5a9bc0;
-  text-decoration: none;
+.submenu {
+  color: #232d3e;
+  
+  h2 {
+    font-size: 28px;
+    border-bottom: 3px dotted #232d3e;
+  }
+
+  h2:hover {
+    color: #232d3e8c;
+  }
+
+  ul {
+    list-style-type: none;
+    font-size: 18px;
+    color: #0041bb;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  a:hover {
+    color: #232d3e8c;
+  }
 }
 
-/* すべてのページの適用 - フッター - */
+.hidden {
+  display: none;
+}
+
+/* フッター */
 .footer {
   background-image: url(../images/footer-bg.png);
   background-repeat: no-repeat;
+  background-size: contain;
   margin-top:30px;
   padding:  80px 15px 20px 15px;
   font-size: 12px;
   color: #3f5170;
+  background-color: #e2f1ff;
 }
 
-/* 個別のスタイル */
-/* index.html */
-.keyvisual{
-  margin: 15px 0 0 0;
-  text-align: center;
-}
 
-/* about.html */
-.shop-photo {
-  float: left;
-  padding: 0 1em 1em 0;
-}
-.clear {
-  clear: both;
-}
+/* 個別のスタイル//////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
 /* テーブル */
 .info {
   border-collapse: collapse;
@@ -135,18 +120,17 @@ header .nav {
 /* book.html */
 .book-item {
   display: flex;
-  border-bottom: 1px dashed #bec2c7;
-  padding: 20px 8px;
+  gap: 16px;
+  margin-top: 32px;
+  /* 画像の縦横比が保持される */
+  align-items: flex-start;
 }
-.book-photo {
-  margin-right: 16px;
-  flex: 1 1 auto;
+/* 偶数番目の要素を選択 */
+.book-item:nth-child(even) {
+  flex-direction: row-reverse;
 }
 .book-text {
-  flex: 0 0 336px;
-}
-.photo {
-  box-shadow: 13px -20px 14px 2px;
+  flex: 1;
 }
 /* access.html */
 .map{
@@ -173,23 +157,14 @@ input[type="submit"] {
   width: 30em;
 }
 
-/* スマートフォン向けCSS */
+/* スマートフォン向けCSS///////////////////////////////////////////////////////////////////////////////////////////////////// */
 @media (max-width: 767px) {
   /* 全体 - ナビゲーション */
-  .wrapper {
-    margin: 0 8px;
-  }
   .logo {
     margin: 30px 0;
   }
   .logo img {
     width: 200px;
-  }
-  .nav {
-    background-color: #dfddda;
-  }
-  .nav li {
-    display: block;
   }
 
   /* book.html - 横並び解除 */
@@ -205,9 +180,9 @@ input[type="submit"] {
   }
 
   /* about.html - 画像のパディングを調整 */
-  .shop-photo {
+  /* .shop-photo {
     padding-right: 0;
-  }
+  } */
 
   /* contact.html - フォーム */
   select {
@@ -223,8 +198,9 @@ input[type="submit"] {
     margin: 20px 0;
     width: 100%;
   }
-
 }
+
+/* これ何？//////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
 section img {
   max-width: 100%;
 }
@@ -259,12 +235,6 @@ img {
   overflow: fidden;
   text-align: center;
 }
-.nav {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 16px 0;
-}
 #prev {
   margin-right: 0.5rem;
   width: 100px;
@@ -281,79 +251,71 @@ img {
   height: 100px;
   background: url(../images/arrow-left.png) no-repeat;
 }
-/* .image_box {
-  text-align: center;
-} */
-.submenu h2 {
-  margin: 0 0 1em 0;
-  font-size: 25px;
-  cursor: pointer;
-  color: #001d50;
-}
-.sidebar h1 {
-  font-size: 35px;
-  color: #060029;
-}
-.submenu h2:hover {
-  color: #382bb1;
-  text-decoration: underline;
-}
-.submenu ul {
-  margin: 0 0 1em 0;
-  list-style-type: none;
-  font-size: 17px;
-}
-.submenu p {
-  margin: 0 0 1em 0;
-  font-size: 17px;
-}
-.submenu a:link {
-  color: #0041bb;
-  text-decoration: none;
-}
-.submenu a:visited {
-  color: #0041bb;
-  text-decoration: none;
-}
-.submenu a:hover {
-  color: #0095cf;
-  text-decoration: none;
-}
-.submenu a:active {
-  color: #0041bb;
-  text-decoration: none;
-}
-.hidden {
-  display: none;
-}
-/* ハンバーガーメニュー */
-.header {
-  padding: 16px 0;
-  
-}
-header .container {
-  display: flex;
-  justify-content: space-between;
-}
-.title-block {
-  flex: 1 1 auto;
-}
+
+
+/* ハンバーガーメニュー////////////////////////////////////////////////////////////////////////////////////////////////////// */
 .hamburger {
   flex:  0 0 60px;
   align-self: center;
-  margin: 16px 16px 8px 0;
-  color: #fff;
+  margin: 16px 0;
 }
-/* ナビゲーションのCSS */
+.btn-trigger {
+  position: relative;
+  width: 50px;
+  height: 44px;
+  cursor: pointer;
+}
+.btn-trigger span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #000000;
+  border-radius: 4px;
+}
+.btn-trigger, .btn-trigger span {
+  display: inline-block;
+  transition: all .5s;
+  box-sizing: border-box;
+}
+.btn-trigger span:nth-of-type(1) {
+  top: 0;
+}
+.btn-trigger span:nth-of-type(2) {
+  top: 20px;
+}
+.btn-trigger span:nth-of-type(3) {
+  bottom: 0;
+}
+#btn01.active span:nth-of-type(1) {
+  -webkit-transform: translateY(20px) rotate(-45deg);
+  transform: translateY(20px) rotate(-45deg);
+}
+#btn01.active span:nth-of-type(2) {
+  opacity: 0;
+}
+#btn01.active span:nth-of-type(3) {
+  -webkit-transform: translateY(-20px) rotate(45deg);
+  transform: translateY(-20px) rotate(45deg);
+}
+
+/* ナビゲーションのCSS/////////////////////////////////////////////////////////////////////////////////////////////////////// */
 #nav {
-  background-color:  #000730;
-  color: rgb(133, 212, 248);
-  width: 270px;
+  display: flex;
+  background-color:  #e6e6e6;
+  width: 260px;
   height: 100%;
-  padding: 1px 16px 1px 16px;
+  padding: 16px;
+  z-index: 3;
+  /* ドロワーナビゲーションの必須スタイル */
+  position: fixed;
+  right: -270px;
+  top: 0;
+  /* 開く、閉じるアニメーション */
+  transition: transform 0.5s;
 }
 #nav li a {
-  color: rgb(133, 212, 248);
+  color: rgb(4, 29, 111);
   text-decoration: none;
   display: block;
   padding: 18px 0;
@@ -364,57 +326,48 @@ header .container {
   padding: 0;
 }
 #nav li a:hover {
-  background-color: rgba(45, 149, 197, 0.493);
+  background-color: rgb(185, 233, 255);
 }
 .bo-da- {
-  border-bottom: 1px solid rgb(133, 212, 248);
+  border-bottom: 1px solid rgb(185, 233, 255);
 }
 .last, .last a {
   width: 230px;
-}
-/* ドロワーナビゲーションの必須スタイル */
-#nav {
-  position: fixed;
-  right: -270px;
-  top: 0;
 }
 /* ドロワーが開かれた時のスタイル */
 .show {
   transform: translate3d(-270px, 0, 0);
 }
-/* 開く、閉じるアニメーション */
-#nav {
-  transition: transform 0.5s;
-}
-/* トップに戻る */
+/* トップに戻る////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
 #page_top{
-  width: 150px;
+  width: 120px;
   height: 90px;
   position: fixed;
   right: 0;
   bottom: -100px;
-  background: #ff009d;
+  background: #1e90ff;
   opacity: 0.8;
-  border-radius: 22.5px;
+  border-radius: 12%;
+  z-index: 2;
 }
 #page_top a{
   position: relative;
   display: block;
-  width: 150px;
+  width: 120px;
   height: 90px;
   text-decoration: none;
 }
 #page_top a::before{
   font-family: 'Font Awesome 5 Free';
   font-weight: 900;
-  content: '\f102';
+  content: '▲';
   font-size: 25px;
   color: #fff;
   position: absolute;
   width: 25px;
   height: 25px;
   top: -25px;
-  bottom: 0;
+  bottom: 10px;
   right: 0;
   left: 0;
   margin: auto;
@@ -422,7 +375,7 @@ header .container {
 }
 #page_top a::after{
   content: 'PAGE TOP';
-  font-size: 19.5px;
+  font-size: 16px;
   color: #fff;
   position: absolute;
   top: 45px;
